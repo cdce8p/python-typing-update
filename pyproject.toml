@@ -38,7 +38,7 @@ black = [
     "black==26.12.0",
 ]
 ruff = [
-    "ruff==0.17.6",
+    "ruff==0.17.7",
 ]
 
 [project.scripts]
