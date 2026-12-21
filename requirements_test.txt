@@ -1,4 +1,4 @@
-mypy==2.4.1
+mypy==2.5.0
 pre-commit==4.7.0
 pylint==4.2.0
 pytest==9.2.0
